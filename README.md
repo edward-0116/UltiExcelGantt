@@ -22,19 +22,34 @@ Spent another countless hours to add more features to make this Gantt chart to b
 - Progress tracking
 - Gantt snapshot tracking
 - Critical tasks display
+- Team capacity tracking
 - Many more....
   
 
 <ins>Overview of Gantt Chart<ins/>
-![image](https://user-images.githubusercontent.com/88188300/159829010-f0a4f6d4-b601-46b5-9a0f-7325df2f775c.png)
-![image](https://user-images.githubusercontent.com/88188300/159832593-e6de905e-d0fb-4d51-8bb5-c4fc1e437b11.png)
-![image](https://user-images.githubusercontent.com/88188300/159832627-1e1da559-4610-4d18-81ea-224c56d5f9d6.png)
-![image](https://user-images.githubusercontent.com/88188300/159832518-ce6dbaf8-811b-49b0-b708-0fc2b1ab206f.png)
+![Gantt chart overview](images/gantt-overview.png)
+![Colour By options](images/gantt-colour-by.png)
+![Plan vs Base display](images/gantt-plan-vs-base.png)
+![Task predecessors](images/gantt-predecessors.png)
+
+
+<ins>Overview of Capacity</ins>
+
+![Capacity table and chart](images/capacity.png)
+
+Shows how busy each team member is on each day, below the Gantt chart.
+- Enter the share of a person's day a task needs in the ⚡ column (100% = full day)
+- The table adds up all tasks for each person per day. The colour goes from green (light) to yellow (half day) to red (full day). Blank means free
+- Above 1.0 turns dark red, which means the person is overloaded
+- Public holidays and leave are shaded. Leave set in the Settings tab counts as fully used (1.0)
+- The chart shows the utilized and available capacity of the whole team. Weekends and public holidays are left out
+- To change who is listed, edit the names in the Capacity table
+- In the 1 year version, the chart covers the first 90 days shown
 
 
 <ins>Overview of Settings Tab<ins/>
-![image](https://user-images.githubusercontent.com/88188300/159829015-f9019280-564b-4577-978d-f89917f66691.png)
-![image](https://user-images.githubusercontent.com/88188300/159832726-cec24f19-c3b5-4f79-894b-47fcb532225a.png)
+![Settings tab overview](images/settings-overview.png)
+![Non working day filter](images/settings-non-working-day.png)
 
 
 
@@ -45,4 +60,4 @@ Spent another countless hours to add more features to make this Gantt chart to b
 >
 >Touch N Go:
 >
->  ![TNG](https://user-images.githubusercontent.com/88188300/170867471-2e3dbbf5-a5ee-4e1b-a743-05dec98c1f86.png)
+>  ![Touch N Go QR code](images/tng-qr.png)
