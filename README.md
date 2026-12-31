@@ -26,6 +26,30 @@ Spent another countless hours to add more features to make this Gantt chart to b
 - Many more....
   
 
+<ins>How to Use: Add and Delete Tasks</ins>
+
+![How to add and delete a task](images/add-delete-task.gif)
+
+First, add these 4 commands to your Quick Access Toolbar (File > Options > Quick Access Toolbar > All Commands):
+- Insert Sheet Rows
+- Delete Sheet Rows
+- Fill Down
+- Fill Up
+
+To add a task:
+1. Click the row number below where you want the new task
+2. Click Insert Sheet Rows
+3. Click Fill Down to copy the task above, or Fill Up to copy the task below
+4. Change the details, such as description, team member, work days and progress
+5. Expand the columns with the + button above Work days to check the start date and predecessor (d. id)
+
+To delete a task, click its row number, then click Delete Sheet Rows (or press Ctrl and -).
+
+Tips:
+- Insert new tasks between the first and last row of a stage, so the stage totals include them
+- If another task depends on the task you deleted, choose a new predecessor (d. id) for it
+
+
 <ins>Overview of Gantt Chart<ins/>
 ![Gantt chart overview](images/gantt-overview.png)
 ![Colour By options](images/gantt-colour-by.png)
